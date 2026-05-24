@@ -1,0 +1,4 @@
+interface:
+  display_name: "Equity Research"
+  short_description: "Build investor-grade industry and company research briefings."
+  default_prompt: "Create an investor-grade research briefing with evidence, quantitative drivers, valuation framing, risks, and catalysts."
